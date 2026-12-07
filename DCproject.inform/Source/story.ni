@@ -374,7 +374,7 @@ A room memory rule for the North Passage:
 The stone door is a locked closed door. It is scenery. The stone door is south of the Entrance to the Osireion and north of the North Passage. Include (- has animate -) when defining the door. The print-name is "stone door".
 The description of the stone door is "[If the door is open]The dark corridor beyond the open door yawns at you. [end if]The forbidding stone door is engraved with a riddle: [line break]    I am yesterday, veiled in shadows. [line break]    I am tomorrow, cloaked in flames. [line break]    A union of gods, a cycle complete.[if Osiris' head is unacquired][paragraph break][print-hint the H2]"
 
-H2 is a tutorial-object. The hint-content is "Time to guess the riddle. But remember, the parser will rarely accept a naked command, even if it just prompted you with a question. Instead, 'SAY [bracket]your answer[close bracket] TO [bracket]the door[close bracket].".
+H2 is a tutorial-object. The hint-content is "Time to guess the riddle. But remember, the parser will rarely accept a naked command, even if it just prompted you with a question. Instead, 'SAY [bracket]your answer[close bracket] TO [bracket]the door[close bracket]'.".
 
 Instead of opening the stone door:
 	if the door is locked:
@@ -398,7 +398,7 @@ Instead of answering the stone door that something:
 
 
 The North Passage is a room in Abydos. It is south of the stone door. "The long narrow passage slopes gently downwards. The northern section of the passage is arched and lined with brick. The southern section is stone clad, and its [walls] are sculpted and painted with scenes from the 'Book of the Gates'. A pitched roof tops this part of the passage. 
-[paragraph break]On the floor, you can see a few miscellaneous items scattered on the floor:[if the ostracon is in the location] a [hieratic ostracon],[end if] a [tall pottery stand], [trial pieces], and a few [plaster casts].
+[paragraph break]On the floor, you can see a few miscellaneous items scattered about:[if the ostracon is in the location] a [hieratic ostracon],[end if] a [tall pottery stand], [trial pieces], and a few [plaster casts].
 [paragraph break][print-hint the H3]"
 
 H3 is a tutorial-object. The hint-content is "'EXAMINE' your surroundings for clues! You can try to EXAMINE anything you see. Most (but not all) interactable objects will be bolded. You can also 'TAKE [bracket]something[close bracket]'. When you are disorientated, you can 'LOOK' to re-print the room description.".
@@ -406,7 +406,7 @@ H3 is a tutorial-object. The hint-content is "'EXAMINE' your surroundings for cl
 [Rule for listing nondescript items of the North Passage:
 	do nothing.]
 
-A hieratic ostracon is a thing in the North Passage. The description of the ostracon is "A shard of pottery is stained with hastily written hieratic, seemingly from when the complex was under construction. It reads: 'Fourth month of prt Day 22, Amount of work done by the Gang of the Left. What it dragged from the Quay of the Fortressof Menmaatre to the south of Menmaatre is Beneficial to Osiris...'". The print-name is "hieratic ostracon"
+A hieratic ostracon is a thing in the North Passage. The description of the ostracon is "A shard of pottery is stained with hastily written hieratic, seemingly from when the complex was under construction. It reads: 'Fourth month of prt Day 22, Amount of work done by the Gang of the Left. What it dragged from the Quay of the Fortress of Menmaatre to the south of Menmaatre is Beneficial to Osiris...'". The print-name is "hieratic ostracon".
 
 Instead of examining the walls in the North Passage, say "A representation of the fore Osiris and Nut, who are merely subordinate sunrise, is painted on the East wall. Sculpted on the West wall is the sunset."
 
@@ -422,7 +422,7 @@ The plaster casts are a thing in the North Passage. The plaster casts are plural
 
 Instead of taking plaster casts, say "Ooh, fun little figures! If only you cared." 
 
-The Great Hall is a room in Abydos. It is south of the North Passage. "The Great Hall widens from the Northern Passage into a long rectangular room. The floor, similar to that of the South Chamber and the passages, is paved with sandstone, and the [walls] are covered with inscriptions. The roofing stones stretched the whole width of the hall, without any pillars or other support. "
+The Great Hall is a room in Abydos. It is south of the North Passage. "The Great Hall widens from the Northern Passage into a long rectangular room. The floor, similar to that of the South Chamber and the passages, is paved with sandstone, and the [walls] are covered with inscriptions. The roofing stones stretch the whole width of the hall, without any pillars or other support. "
 
 Instead of examining the walls in the Great Hall, say "The North and South Walls are covered with inscriptions. The West Wall is divided into three parts vertically; the portion to the left hand is filled with a colossal scene of the Vivification of Osiris; the middle portion contains part of the Chapter of knowing the Names of Osiris; the right hand portion is occupied with the figure of King Merenptah standing before a heaped-up table of offerings, and making an offering of incense. The wall has a frieze of the kheker ornament painted in yellow, blue, green, and black." 
 
@@ -444,23 +444,23 @@ Instead of examining the walls in the South Chamber, say "Parts of the Book of t
 
 The faience ankh is in the South Chamber. The description of the faience ankh is "A delicate yet sturdy ankh, the symbol of life, carved from faience. " 
 
-The pottery jars are in the South Chamber. The description of the pottery jars is " Several small jars of varying shapes and sizes rest against the wall. Their surfaces are worn. Traces of paint suggesting they once bore vibrant designs. Among them, you see a broken jar with natron and another fallen to the floor, with dried red stains around the rim." The indefinite article is "some".
+The pottery jars are in the South Chamber. The description of the pottery jars is "Several small jars of varying shapes and sizes rest against the wall. Their surfaces are worn. Traces of paint suggest they once bore vibrant designs. Among them, you see a broken jar with natron and another fallen to the floor, with dried red stains around the rim." The indefinite article is "some".
 	
 Instead of taking the pottery jars, say "These? No thank you.".
 
 A wooden plank is in the South Chamber. The description of the wooden plank is "A short, splintered plank of cedar wood."
 
-A beaded necklace is in the South Chamber. The description is "A beautiful but simple necklace of faience, carnelian, and lapiz lazuli. An eye of horus pendant hangs from it."
+A beaded necklace is in the South Chamber. The description is "A beautiful but simple necklace of faience, carnelian, and lapis lazuli. An Eye of Horus pendant hangs from it."
 
 Some knick-knacks are in the South Chamber. The description of some knick-knacks is "You sift through the assorted items: a bead that may have been part of a necklace, a sliver of ivory that was used as a tool, a draining liquid water clock, and a beaded necklace, its string worn thin but its beads still bright."
 
-A mummy bandage strip is in the South Chamber. The description is "A piece of linen, seemingly part of an old mummy bandage, stiff w ith dried resin." The print-name is "mummy bandage strip".
+A mummy bandage strip is in the South Chamber. The description is "A piece of linen, seemingly part of an old mummy bandage, stiff with dried resin." The print-name is "mummy bandage strip".
 
 The Sloped Passage is a room in Abydos. It is east of the Great Hall. The description is "More text covers these walls. You're getting tired of them.".
 
 [x wall]
 
-The First Transverse Chamber is a room in Abydos. It is east of the Sloped Passage. "You enter a long narrow chamber with a saddled roof. You see no end to the inscriptions everywhere. To your east there is a grand and collonaded hall. However, surrounding the entire central island is a [moat], preventing you from going through. If only you had something that help you cross the water..." 
+The First Transverse Chamber is a room in Abydos. It is east of the Sloped Passage. "You enter a long narrow chamber with a saddled roof. You see no end to the inscriptions everywhere. To your east there is a grand and colonnaded hall. However, surrounding the entire central island is a [moat], preventing you from going through. If only you had something that would help you cross the water..." 
 	
 [x wall]
 
@@ -484,7 +484,7 @@ Instead of going to the Central Nave:
 		wait for any key;
 		continue the action;
 		
-The Central Nave is a room in Abydos. It is east of the First Transverse Chamber. "You stand among the columns of the central nave, turning slowly to take in your surroundings. A [moat] surrounds the entire central nave, like primeval waters around the first land. Seventeen small [cells] line the walls beyond the moat, most of which are shrouded in darkness. One directly east opens toward a bigger chamber. [paragraph break]The ceiling echoes the structure of a sarcophagus. A large [set-link the statue of Osiris] dominates the center of the room, its scale representative of what could have only been a god. A [funerary bier] sits in front of it, shaped like two side by side lions. "
+The Central Nave is a room in Abydos. It is east of the First Transverse Chamber. "You stand among the columns of the central nave, turning slowly to take in your surroundings. A [moat] surrounds the entire central nave, like primeval waters around the first land. Seventeen small [cells] line the walls beyond the moat, most of which are shrouded in darkness. One directly east opens toward a bigger chamber. [paragraph break]The ceiling echoes the structure of a sarcophagus. A large [set-link the statue of Osiris] dominates the center of the room, its scale representative of what could have only been a god. A [funerary bier] sits in front of it, shaped like two lions side by side. "
 	
 The cells are scenery in the Central Nave. The description is "Of the seventeen cells, sixteen are covered by rotting wood doors."
 	
@@ -504,13 +504,13 @@ Before going when the location is the Central Nave:
 	otherwise:
 		say "With the moat surrounding the central nave, it's a struggle to go anywhere." instead.
 
-The Tomb of Osiris is a room in Abydos. It is east of the Central Nave. "A long narrow chamber that mirrors the one across from the central nave, with depictions of Nut and Geb on the [painted roof] and [walls] have depictions of Nut and Geb. At the center of the room is a [set-link the sarcophagus], its wooden frame lavishly painted in the style of the New Kingdom. [if sarcophagus is locked]You feel that there is something--or someone--important inside..."
+The Tomb of Osiris is a room in Abydos. It is east of the Central Nave. "A long narrow chamber that mirrors the one across from the central nave, with depictions of Nut and Geb on the [painted roof] and [walls]. At the center of the room is a [set-link the sarcophagus], its wooden frame lavishly painted in the style of the New Kingdom. [if sarcophagus is locked]You feel that there is something--or someone--important inside..."
 
 The painted roof is scenery in the Tomb of Osiris. The description of the painted roof is "The depiction of Nut, her star-strewn body stretching across the heavens, is both graceful and imposing. Beneath her, Geb lies in repose, his green-toned skin symbolizing fertility and life. The colors have dulled over time, but the craftsmanship is evident." The print-name is "roof".
 
 Instead of examining the walls in the Tomb of Osiris, say "The hieroglyphs here are meticulously carved, detailing invocations to the gods and protective spells. Some portions of the text are damaged, yet the overall message of guidance and protection is clear.".
 
-The sarcophagus is a closed, locked container. It is scenery. It is in the Tomb of Osiris. The description of the sarcophagus is "The sarcophagus is a masterpiece of New Kingdom artistry. Crafted from cedar wood, its surface is painted with intricate designs. Bright swirls of blue decorated much of the lid, complete with tiny figures and symbols of life, prosperity, and health. Its occupant must have made it auto-update every now and then to keep up with the most popular trends. [if Osiris' head is unacquired][paragraph break][print-hint the H4a]". The sarcophagus has matching key the faience ankh. The print-name is "sarcophagus".
+The sarcophagus is a closed, locked container. It is scenery. It is in the Tomb of Osiris. The description of the sarcophagus is "The sarcophagus is a masterpiece of New Kingdom artistry. Crafted from cedar wood, its surface is painted with intricate designs. Bright swirls of blue decorate much of the lid, complete with tiny figures and symbols of life, prosperity, and health. Its occupant must have made it auto-update every now and then to keep up with the most popular trends. [if Osiris' head is unacquired][paragraph break][print-hint the H4a]". The sarcophagus has matching key the faience ankh. The print-name is "sarcophagus".
 
 H4a is a tutorial-object. The hint-content is "To find out what's inside, you better OPEN it first."
 
@@ -529,7 +529,7 @@ Instead of unlocking the sarcophagus with the faience ankh:
 	now the sarcophagus is open;
 	say "You unlock the sarcophagus. The head of Osiris is inside![paragraph break]";
 	wait for any key;
-	say "...but the rest of him isn't. What a pain. As much as you are a firm believer of the old chop-and-scatter method, you wish Seth hadn't been so diligent. [paragraph break]";
+	say "...but the rest of him isn't. What a pain. As much as you are a firm believer in the old chop-and-scatter method, you wish Seth hadn't been so diligent. [paragraph break]";
 	wait for any key;
 	say "Anyhow, now that you've found a body part, you can TAKE it and move on."
 
@@ -554,7 +554,7 @@ After taking Osiris' head for the first time:
 	wait for any key;
 	say "...No reply.[paragraph break]";
 	wait for any key;
-	say "You shake the head, hoping to wake it up. There's still silence. And it's remarkably light for its size. Could it be..that there's no brain inside?[paragraph break]";
+	say "You shake the head, hoping to wake it up. There's still silence. And it's remarkably light for its size. Could it be...that there's no brain inside?[paragraph break]";
 	wait for any key;
 	say "...[paragraph break]";
 	wait for any key;
@@ -608,7 +608,7 @@ Check inserting something into the body bag:
 	if the noun is not a body part:
 		say "The body bag isn't for [the noun]. If you put something unrelated, it would just be a bag!" instead.
 
-A workman is a person. The workman carries a body bag. The workman can be curious or uncurious. The workman is uncurious. The description of the workman is "A middle aged man, probably with degenerative joint disease."
+A workman is a person. The workman carries a body bag. The workman can be curious or uncurious. The workman is uncurious. The description of the workman is "A middle-aged man, probably with degenerative joint disease."
 
 Rule for writing a paragraph about the workman when the location is the Workmen's Village:
 	say "You scan the crowd and see a [workman] loitering about.[first time][line break][print-hint H5a][line break][only]".
@@ -621,7 +621,7 @@ When Brain Acquisition begins:
 [maybe in future make player have to "hide head" first]
 Instead of talking to the workman during Discovery:
 	say "You suddenly realize that you are holding a decapitated head in broad daylight. You hastily cram the head under your shirt and try not to look suspicious. Now you're ready to make human conversation. [paragraph break]";
-	say "'Hey, you.' you called to the workman.  [paragraph break]";
+	say "'Hey, you,' you called to the workman.  [paragraph break]";
 	wait for any key;
 	say "The workman turns around with a disgruntled expression. 'What do you want, lady?' he asks.  [paragraph break]";
 	wait for any key;
@@ -652,7 +652,7 @@ Instead of showing the head to the curious workman during Get Body Bag:
 	now the body bag is acquired.
 
 Instead of talking to the workman during Exploration:
-	say "The workman looks at you with exasperation. 'Lady, can't you see I've got a job to do? I've told you everything I know. Go to that old Aten temple for your weird heads."
+	say "The workman looks at you with exasperation. 'Lady, can't you see I've got a job to do? I've told you everything I know. Go to that old Aten temple for your weird heads.'"
 	
 Instead of showing the head to the uncurious workman during Exploration:
 	say "You don't think showing off Osiris` head again is necessary. Even if it might be funny.".
@@ -664,9 +664,9 @@ An oxcart is a rideable vehicle. "An [oxcart] sits here unattended." The descrip
 When Exploration begins:
 	now the oxcart is in Outside the Walled Village.
 
-The Ruined City is a room in Amarna. It is west of Outside the Walled Village. "This glorious city, once the capital of Egypt, is nothing but ruins and foundations. Vegetation is sparse, only a few stubborn weeds grasp at the crumbled one-urban floors. To the side of a particularly dilapidated building, you see a rather [set-link the unique bush]. In the distance, to the north, you see a small standing structure. It sticks out like a sore thumb amongst the desolation."
+The Ruined City is a room in Amarna. It is west of Outside the Walled Village. "This glorious city, once the capital of Egypt, is nothing but ruins and foundations. Vegetation is sparse, only a few stubborn weeds grasp at the crumbled once-urban floors. To the side of a particularly dilapidated building, you see a rather [set-link the unique bush]. In the distance, to the north, you see a small standing structure. It sticks out like a sore thumb amongst the desolation."
 
-The Unique Bush is an herb-plant. It is in the ruined city. The print-name is "unique looking bush". The description of the unique bush is "The bush is indeed, unique. You see no others in the near vicinity, thus, as far as you're concerned, it must be a Unique Bush. It was also, unfortunately, in the process of blooming, [if the buds of a unique bush is on top of the unique bush]and you can see [set-link the buds of a unique bush] sneaking out of the leafy mass out like weird green fleas. [else]but your earlier efforts ensured that no flowers would see the light of day. [end if]".
+The Unique Bush is an herb-plant. It is in the ruined city. The print-name is "unique looking bush". The description of the unique bush is "The bush is indeed unique. You see no others in the near vicinity, thus, as far as you're concerned, it must be a Unique Bush. It is also, unfortunately, in the process of blooming, [if the buds of a unique bush is on top of the unique bush]and you can see [set-link the buds of a unique bush] sneaking out of the leafy mass like weird green fleas. [else]but your earlier efforts ensured that no flowers would see the light of day. [end if]".
 	
 The buds of a unique bush is undescribed.
 
@@ -713,7 +713,7 @@ Some lumps of myrrh are in the Sanctuary. The lumps of myrrh are plural-named. T
 
 The carved altars are scenery in the Sanctuary. "The low altars are made of sandstone, each inscribed with dedications to Aten." The print-name is "altars". Understand "altar" as the carved altars.
 
-The offerings are things in the Sanctuary. The description of offerings is "Arranged atop the altars are offerings of bread and beer. They looks fresh, as if newly placed by worshippers. Odd. Wasn't this place abandoned?". The print-name is "offerings". Understand "offering" as offerings. 
+The offerings are things in the Sanctuary. The description of offerings is "Arranged atop the altars are offerings of bread and beer. They look fresh, as if newly placed by worshippers. Odd. Wasn't this place abandoned?". The print-name is "offerings". Understand "offering" as offerings. 
 
 The Aten shrine is scenery in the Sanctuary. "At the heart of the sanctuary stands a majestic shrine dedicated to Aten. The shrine captures and reflects the abundant sunlight that bathes the room. The central depiction of the Aten radiates golden beams that dance across the walls, filling the space with a divine glow." The print-name is "shrine".
 
@@ -741,7 +741,7 @@ The south mural is scenery in the Underground Chapel. The description is "This m
 
 The east mural is scenery in the Underground Chapel. The description is "The weathered relief on the eastern wall shows nothing but a simple, unadorned sun disk. Time has erased the surrounding details, leaving only faint traces of the elaborate etchings." The print-name is "east mural".
 
-The west mural is scenery in the Underground Chapel. The description is "This mural shows a man makes an offering to Aten. Cradled carefully in his hands is...a small duck?[paragraph break]Ha. You would never settle for such meager offerings." The print-name is "west mural".
+The west mural is scenery in the Underground Chapel. The description is "This mural shows a man making an offering to Aten. Cradled carefully in his hands is...a small duck?[paragraph break]Ha. You would never settle for such meager offerings." The print-name is "west mural".
 
 Understand "north wall" or "n wall" or "north mural" as the north mural when the location is the Underground Chapel.
 
@@ -783,7 +783,7 @@ Instead of touching something in the Underground Chapel:
 		if the number of correct touches is 0:
 			say "Nothing happens.";
 		else:
-			say "You felt something crash.";
+			say "You feel something crash.";
 		refill the sequence;
 		now the number of correct touches is 0.
 
@@ -927,7 +927,7 @@ The coriander plant is an herb-plant in the Temple of Thutmoses III. The print-n
 
 Instead of taking the coriander plant, say "The priests would notice if their precious plant went missing. It's not native to here, after all. But no one would notice if you just... ran your fingers through it and grabbed a little something."
 
-Coriander seeds are on the coriander plant. The description is "A pinch of small, round looking seeds."
+Coriander seeds are on the coriander plant. The description is "A pinch of small, round-looking seeds."
 
 Instead of going North in the Temple of Thutmoses III:
 	say "A few mortuary temples can be seen off in the distance, but something tells you it won't be very productive.".
@@ -943,7 +943,7 @@ Instead of examining the faded reliefs:
 	wait for any key;
 	say "But this... appears to show an entirely different kind of battle. A massive Egyptian figure fends off the Hittites alone, with no other Egyptians in sight. Is that towering figure... Ramesses II? [paragraph break]";
 	wait for any key;
-	say "Near the bottom of the relief, you notice grafitti scrawled onto the stone. It reads: 'Did he really fight all alone?'"
+	say "Near the bottom of the relief, you notice graffiti scrawled onto the stone. It reads: 'Did he really fight all alone?'"
 	
 Understand "walls" or "reliefs" or "Battle of Kadesh" as faded reliefs when the location is the Ramesseum. 
 
@@ -959,26 +959,26 @@ The greeting dialogue of the Ramesseum attendant is "'Welcome, welcome!' the att
 Table of Ramesseum Attendant's General Chatter
 chatter
 "'You know, Ramesses II himself commissioned this place,' the attendant beams like he didn't just impart the label on the wall. 'Colossal statues, epic battles, the works. We really don't need to try very hard to impress people.'"
-"'You see all this sand? It's from all the tourists.' he says, still smiling. 'Some people hate the sweeping, but it's good for business. More sand, more visitors. More visitors, more stories to tell.'[paragraph break]"
+"'You see all this sand? It's from all the tourists,' he says, still smiling. 'Some people hate the sweeping, but it's good for business. More sand, more visitors. More visitors, more stories to tell.'[paragraph break]"
 
 Instead of talking to the Ramesseum attendant:
 	if Heal Heracles is happening:
-		say "'The House of Life? Right through there!' she says, pointing west, delighted you asked. 'Enormous library. Scrolls on everything—medicine, magic, more medicine. We're very proud of it.'";
+		say "'The House of Life? Right through there!' he says, pointing west, delighted you asked. 'Enormous library. Scrolls on everything—medicine, magic, more medicine. We're very proud of it.'";
 	if Organ Acquisition is happening and the Kidnapping is not happening:
-		say "'Soldiers came through asking questions about some foreigners,' she says, unbothered. 'Very polite, all things considered.'";
+		say "'Soldiers came through asking questions about some foreigners,' he says, unbothered. 'Very polite, all things considered.'";
 	otherwise:
 		choose a random row in Table of Ramesseum Attendant's General Chatter;
 		say "[chatter entry]".
 
-The Temple of Thutmoses IV is south of the Ramesseum. It is in Thebes. "Painted sand stone reliefs cover the [set-link mortuary temple of Thutmoses IV]. The vast temenos wall loom over you, making this temple look the same as any other temple in this area. "
+The Temple of Thutmoses IV is south of the Ramesseum. It is in Thebes. "Painted sandstone reliefs cover the [set-link mortuary temple of Thutmoses IV]. The vast temenos wall looms over you, making this temple look the same as any other temple in this area. "
 	
-The mortuary temple of Thutmoses IV is scenery in the Temple of Thutmoses IV. The print-name is "temple". The description is "You see a scattering of faience stelae at the base of the imposing enclosure wall, some of them encrusted in gold. As you look closer at the temple walls itself, you can see images of Thutmose IV (of course), Amun-Min (you wonder if he puts his weapon of mass destructuction for use besides his own hands), and some god  carrying an offering table with scepters, ankhs, and vases."
+The mortuary temple of Thutmoses IV is scenery in the Temple of Thutmoses IV. The print-name is "temple". The description is "You see a scattering of faience stelae at the base of the imposing enclosure wall, some of them encrusted in gold. As you look closer at the temple walls themselves, you can see images of Thutmose IV (of course), Amun-Min (you wonder if he puts his weapon of mass destruction for use besides his own hands), and some god carrying an offering table with scepters, ankhs, and vases."
 
-The Temple of Tawosret is south of the Temple of Thutmoses IV. It is in Thebes. "Little remains of the Temple of Tawosret, thoroughly destroyed after Ramesses III got his grubby hands on it. Tawosret, along with Hatshepsut, were some of the few women who ruled Egypt as a pharaoh. Given their destroyed temples, the Egyptians sure seem to hate women as much the Greeks... 
+The Temple of Tawosret is south of the Temple of Thutmoses IV. It is in Thebes. "Little remains of the Temple of Tawosret, thoroughly destroyed after Ramesses III got his grubby hands on it. Tawosret, along with Hatshepsut, were some of the few women who ruled Egypt as a pharaoh. Given their destroyed temples, the Egyptians sure seem to hate women as much as the Greeks... 
 [paragraph break]You can look around Thebes for something—or maybe someone—useful. [if the sun chariot is in the location]Your [sun chariot] is parked nearby.[end if]"
 
 
-The Temple of Merneptah is south of the Temple of Tawosret. It is in Thebes. "Here, the shadow of Ramesses II's reign looms. Merneptah, his thirteenth son, came into the throne at the advanced age of 55 and died not ten years later. His mortuary temple reflects his hasty ascent and further ascent, made largely from recut and reinscribed stone from nearby temples (Amenhotep III turns in his tomb)."
+The Temple of Merneptah is south of the Temple of Tawosret. It is in Thebes. "Here, the shadow of Ramesses II's reign looms. Merneptah, his thirteenth son, came to the throne at the advanced age of 55 and died not ten years later. His mortuary temple reflects his hasty ascent and further ascent, made largely from recut and reinscribed stone from nearby temples (Amenhotep III turns in his tomb)."
 
 A Collection of Three Temples is a room. It is south of the Temple of Merneptah. It is in Thebes. "You see the temples of [set-link Temple of Thutmoses I], [set-link Temple of Amenhotep Son of Hapu], and [set-link Smaller Temple of Thutmoses III]."
 
@@ -986,13 +986,13 @@ The Temple of Thutmoses I is scenery in the Collection of Three Temples. "The Te
 
 The Temple of Amenhotep Son of Hapu is scenery in the Collection of Three Temples. "The Temple of Amenhotep, Son of Hapu is here. He was revered as a scribe and later deified for his great wisdom." The print-name is "Amenhotep Son of Hapu".
 
-The Smaller Temple of Thutmoses III is scenery in the Collection of Three Temples. "The smaller Temple of Thutmoses III is here. It's also honoring Thutmoses III  -- just at a smaller scale. It's not about the size of the temple but the quality of the offerings." The print-name is "Thutmoses III".
+The Smaller Temple of Thutmoses III is scenery in the Collection of Three Temples. "The smaller Temple of Thutmoses III is here. It's also honoring Thutmoses III -- just at a smaller scale. It's not about the size of the temple but the quality of the offerings." The print-name is "Thutmoses III".
 
-The Temple of Amenhotep III is east of the the Collection of Three Temples. It is in Thebes. "Amenhotep III's vast [set-link mortuary temple] lies here. Even in partial ruin, the temple reflects the grandeur of his reign."
+The Temple of Amenhotep III is east of the Collection of Three Temples. It is in Thebes. "Amenhotep III's vast [set-link mortuary temple] lies here. Even in partial ruin, the temple reflects the grandeur of his reign."
 
 The mortuary temple of Amenhotep III is scenery in the Temple of Amenhotep III. The print-name is "mortuary temple".
 
-The Memnon Colossi is east of the Temple of Amenhotep III. It is in Thebes. "Two massive statues of Amenhotep III squat side by side, one to the [set-link the northern statue], and the other to the [set-link the southern statue]. Their overly pristine condition brings about  your sudden urge to deface these statues. Graffiti, perhaps?"
+The Memnon Colossi is east of the Temple of Amenhotep III. It is in Thebes. "Two massive statues of Amenhotep III squat side by side, one to the [set-link the northern statue], and the other to the [set-link the southern statue]. Their overly pristine condition brings about your sudden urge to deface these statues. Graffiti, perhaps?"
 
 Defacing is an action applying to one visible thing. Understand "deface [something]" or "graffiti [something]" as defacing.
 
@@ -1035,7 +1035,7 @@ The greeting dialogue of the Horemheb attendant is "The attendant glances up, su
 Table of Horemheb Attendant's Early Chatter
 chatter
 "'You've been to the Ramesseum, I take it,' the attendant says sourly. 'Everyone has. Ramesses II, Ramesses II, Ramesses II. You know Horemheb reunified the whole administration after Akhenaten's mess? Cleaned house, restored the temples, fixed the tax rolls. Nobody carves a relief about fixing the tax rolls.'"
-"'I've been hearing terrible rumors everywhere,' he hisses conspiratorally. 'The judgements of the dead have been backed up for months. If Horemheb was in charge, everything would've been sorted by now.'"
+"'I've been hearing terrible rumors everywhere,' he hisses conspiratorially. 'The judgements of the dead have been backed up for months. If Horemheb was in charge, everything would've been sorted by now.'"
 
 Table of Horemheb Attendant's Healing Chatter
 chatter
@@ -1092,9 +1092,9 @@ A writing implement is a kind of thing. A writing surface is a kind of thing.
 
 Reed pens are a writing implement on the scribal palette. The reed pens are plural-named. Understand "pen" or "reed pen" as reed pens. The description is "Three pens of cut reed are in the palette. You can see that some are more battered than others, and all of them stained with ink."
 
-Instead of taking the reed pens, say "You don't really want them. They're all at least a little crusty, if not already reaching the end of its lifespan."
+Instead of taking the reed pens, say "You don't really want them. They're all at least a little crusty, if not already at the end of their lifespan."
 
-Instead of taking the scribal palette, say "Thin chains attach the palette to the table so to prevent vistors from making off with it. So much for the Ramesseum being a rich and grandiose place.".
+Instead of taking the scribal palette, say "Thin chains attach the palette to the table so as to prevent visitors from making off with it. So much for the Ramesseum being a rich and grandiose place.".
 
 The fever phylactery is a thing. The description is "A clean papyrus amulet, inscribed with some magical words:
 
@@ -1136,7 +1136,7 @@ Heracles is a man. Heracles can be sick or healthy. Heracles can be conscious or
 
 The printed name of Heracles is "[if Heracles is unidentified]a strange man[otherwise]Heracles[end if]".
 
-Understand "man"and "strange man" as Heracles when Heracles is unidentified.
+Understand "man" and "strange man" as Heracles when Heracles is unidentified.
 Understand "Heracles" or "Herakles" or "man" or "strange man" as Heracles
     when Heal Heracles is happening and Heracles is identified.
 Understand "Heracles" or "Herakles" as Heracles
@@ -1299,7 +1299,7 @@ Instead of answering that "spell", say "Try saying out the full spell.".
 Understand "recite spell" or "say spell" as a mistake ("Try saying out the full spell.") when the papyri is examined.
 
 Carry out chanting:
-	say "You mumbled elusively."
+	say "You mumble elusively."
 
 Instead of chanting in the presence of sick Heracles:	
 	say "You recite the spell.[paragraph break]";
@@ -1339,7 +1339,7 @@ Section 4 - After the heart
 
 Section 5 - Thebes NPCs
 
-A person can be greeted or ungreeted. A person is usually ungreeted. A person has some text called the greeting dialogue. The greeting dialogue of a person is usually "Hello, they greeted impassionately.".
+A person can be greeted or ungreeted. A person is usually ungreeted. A person has some text called the greeting dialogue. The greeting dialogue of a person is usually "'Hello,' they greeted impassively.".
 
 Instead of talking to a person (called the target) when the greeting dialogue of the target is not "" and the target is ungreeted:
 	now the target is greeted;
@@ -1361,7 +1361,7 @@ The greeting dialogue of the street vendor is "'Looking to buy?' the vendor asks
 Table of Street Vendor's General Chatter
 chatter
 "'Got shooed clean off the steps of Ramesses III's temple this morning,' the vendor grumbles, dusting sand off his wares. 'No appreciation for honest commerce around here.'"
-"'You hear the statues sing yet?' he asks, nodding east toward the Memnon colossi. 'Neither have I, and I've been sitting here for six years.' [paragraph break]He pauses.[paragraph break]'Although... I've been hearing some strange rumors about them as of late. Can't say exactly what, but people swear they've been hearing angry mutters coming from one of these statues. Not even singing anymore, would you believe! Swearing! How scandolous!'"
+"'You hear the statues sing yet?' he asks, nodding east toward the Memnon colossi. 'Neither have I, and I've been sitting here for six years.' [paragraph break]He pauses.[paragraph break]'Although... I've been hearing some strange rumors about them as of late. Can't say exactly what, but people swear they've been hearing angry mutters coming from one of these statues. Not even singing anymore, would you believe! Swearing! How scandalous!'"
 
 Table of Street Vendor's Healing Chatter
 chatter
@@ -1453,7 +1453,7 @@ yappery
 "Heracles bellows, 'Why does the sun have to be so bright? Someone extinguish it!' His voice booms across the area, turning every head."
 "'This humidity is a mighty adversary,' Heracles complains. 'Medea! Use your Colchian magic to fix it!'[paragraph break]As he speaks, you notice a few people looking at you...[paragraph break]"
 "Heracles scratches his head. 'My head’s still a little ouchie. Could you—like, I dunno—magic it away?'[paragraph break]"
-"'Thanks again for your help,' Heracles says. 'Athough I totally had it handled.[paragraph break]"
+"'Thanks again for your help,' Heracles says. 'Although I totally had it handled.'[paragraph break]"
 "'Have you ever tried cleaning out stables for a living?' Heracles complains. 'Makes any quest seem easy.'[paragraph break]"
 "'I just have to ask,' Heracles says. 'What made you do it?' [paragraph break]You give no reply...[paragraph break]"
 "Heracles groans, clutching his temples. 'All this talk of gods and brothers and chopping...Egypt is so strange! I'd rather wrestle another lion!!'[paragraph break]His loud voice draws a few curious eyes...[paragraph break]" 
@@ -1477,7 +1477,7 @@ The Kidnapping is a scene. The Kidnapping begins when the number of filled rows 
 When the Kidnapping begins:
 	say "Suddenly a gang of men rush at the two of you, catching you by surprise!![paragraph break]";
 	wait for any key;
-	say "Despite your struggles, they knock you unconscious and drag you away.You've been kidnapped!![paragraph break]";
+	say "Despite your struggles, they knock you unconscious and drag you away. You've been kidnapped!![paragraph break]";
 	wait for any key;
 	say "You wake up bleary-eyed in a dark, musty prison cell.[paragraph break]";
 	wait for any key;
@@ -1494,11 +1494,11 @@ When the Kidnapping begins:
 	wait for any key;
 	say "'Sorry, bro,' Heracles replies. 'We have no clue who you are.' [paragraph break]";
 	wait for any key;
-	say "'I'm not your bro,' Busiris says. 'But I suppose it hardly matters who I am. What matters is what you'll soon be: sacrificed to the gods. '[paragraph break]";
+	say "'I'm not your bro,' Busiris says. 'But I suppose it hardly matters who I am. What matters is what you'll soon be: sacrificed to the gods.'[paragraph break]";
 	wait for any key;
 	say "What?! [paragraph break]";
 	wait for any key;
-	say "'Yes!' Burisis continues, pleased by your wariness. 'The ritual shedding of foreign blood is the main tourist attraction here. And you have only that loudmouth over there to thank for your capture. Normally we have a 35% success rate in capturing a foreigner--but thanks to him, we're certain you're Greek!' [paragraph break]";
+	say "'Yes!' Busiris continues, pleased by your wariness. 'The ritual shedding of foreign blood is the main tourist attraction here. And you have only that loudmouth over there to thank for your capture. Normally we have a 35% success rate in capturing a foreigner--but thanks to him, we're certain you're Greek!' [paragraph break]";
 	wait for any key;
 	say "You turn to Heracles, giving him a nasty look. He looks at you sheepishly. 'Sorry...' [paragraph break]";
 	wait for any key;
@@ -1506,7 +1506,7 @@ When the Kidnapping begins:
 	wait for any key;
 	say "With that, he leaves you two alone. You turn to Heracles, ready to give him a piece of your mind, only to find him eyeing the bars of your jail cell. [paragraph break]";
 	wait for any key;
-	say "'Umm..Medea...the gaps of the bars are pretty wide! I think we can slip through them!' [paragraph break]";
+	say "'Umm...Medea...the gaps of the bars are pretty wide! I think we can slip through them!' [paragraph break]";
 	wait for any key;
 	say " You watch Heracles try to squeeze through the bars. It is a resounding failure. He tries again. It's an even more resounding failure. [paragraph break]";
 	wait for any key;
@@ -1635,12 +1635,12 @@ Section 2 - Busiris Palace
 
 [geometric fresco minipuzzle somewhere, check zeugma pics]
 
-Central Court is a room in Busiris. "A grandoise courtyard with a massive stone altar at its center. The walls are lined with colorful frescoes. Several doors lead off into other parts of the palace. Despite the size and opulence of this room, it is practically empty, with a single temple grunt idling about."
+Central Court is a room in Busiris. "A grandiose courtyard with a massive stone altar at its center. The walls are lined with colorful frescoes. Several doors lead off into other parts of the palace. Despite the size and opulence of this room, it is practically empty, with a single temple grunt idling about."
 The stone altar is scenery in the Central Court. "An enormous altar with the dried blood of your countrymen crusted on its surface. A good spot for sacrificing, it seems."
 Instead of taking stone altar:
         say "Nice try. Not even Heracles is strong enough for this one."
         
-The frescoes are scenery in the Central Court. "Intricate scenes depicting the ritual slaughter of your countrymen. You take a moment to admire the artistry. Although fresco-Busiris looks considerably more tall and handsome than the real deal..."
+The frescoes are scenery in the Central Court. "Intricate scenes depicting the ritual slaughter of your countrymen. You take a moment to admire the artistry. Although fresco-Busiris looks considerably taller and more handsome than the real deal..."
 Understand "colorful frescoes" as frescoes.
 Instead of talking to Heracles in the Central Court for the first time:
         say "Heracles is staring at the frescoes, gaze fixed on a particularly gruesome scene. 'Do you... do you think we'll end up like them?' [paragraph break]";
@@ -1678,7 +1678,7 @@ After reading a command when grunt-conversation is true:
 		show the grunt menu;
 		reject the player's command;
 	otherwise if the player's command matches "2":
-		say "'The king? Well, he likes two things: sacrifices and collectibles. Oonly sacrifices Greeks, though he collects all sorts of junk—got this fancy aged liver a while back, but he won't even let us cook it, so it's just rotting in a jar. Actually, he likes three things: sacrifices, collectibles, and starving his employees...'[paragraph break]"; 
+		say "'The king? Well, he likes two things: sacrifices and collectibles. Only sacrifices Greeks, though he collects all sorts of junk—got this fancy aged liver a while back, but he won't even let us cook it, so it's just rotting in a jar. Actually, he likes three things: sacrifices, collectibles, and starving his employees...'[paragraph break]"; 
 		wait for any key;
 		say "Aged liver? As the temple grunt rants about his exploitive employer, you shoot a glance at Heracles...who wasn't paying attention. [paragraph break]"; 
 		show the grunt menu;
@@ -1704,7 +1704,7 @@ King Busiris is a person. King Busiris can be alive or dead. King Busiris is ali
 
 [pillar hall]
 
-Pillar Hall is a room in Busiris. It is north of Central Court. Pillar Hall is northeast of Hallway. "A vast hall stretches before. At the far end is a raised daïs with a stone lamp resting on its lower step. The air here thrums with an eerie power."
+Pillar Hall is a room in Busiris. It is north of Central Court. Pillar Hall is northeast of Hallway. "A vast hall stretches before you. At the far end is a raised daïs with a stone lamp resting on its lower step. The air here thrums with an eerie power."
 
 The raised daïs is in the Pillar Hall. The description of the raised daïs is "A low platform on which a king would presumably preside."
 
@@ -1746,7 +1746,7 @@ Instead of examining Heracles in the Pillar Hall:
 	say "Heracles surveys the room with a curious gaze."
 	
 Instead of talking to Heracles in the Temple Repository when the lid is unlifted: 
-	say "Heracles says, 'What a boring little closet! A real shame. Shouldn't a Temple Repository come with a glorious treasure trove?"
+	say "Heracles says, 'What a boring little closet! A real shame. Shouldn't a Temple Repository come with a glorious treasure trove?'"
 	
 [crypt of osiris]
 
@@ -1781,7 +1781,7 @@ Corridor of Procession East is a corridor in Busiris. It is south of Central Cou
 
 [Shrine Room]
 
-Shrine Room is a room in Busiris. It is east of Corridor of Procession. "The dim torchlight illuminates the altars dedicaed to various deities."
+Shrine Room is a room in Busiris. It is east of Corridor of Procession. "The dim torchlight illuminates the altars dedicated to various deities."
 
 [Double Axe Hall]
 
@@ -1808,7 +1808,7 @@ The pithoi are plural-named. The pithoi are in the West Magazines. The descripti
 Instead of taking pithoi:
 	say "They're much too heavy to carry."
 
-The abandoned medical papyrus scrap is in the West Magazines. The description of the abandoned medical papyrus scrap is "A crumpled and yellowing scrap of papyrus. It reads: 'A liver that is too full of blood can produce all diseases'. Truly salient advice. You ought to bring it up at your next check-up.". The print-name is "papyrus scrap".
+The abandoned medical papyrus scrap is in the West Magazines. The description of the abandoned medical papyrus scrap is "A crumpled and yellowing scrap of papyrus. It reads: 'A liver that is too full of blood can produce all diseases.' Truly salient advice. You ought to bring it up at your next check-up.". The print-name is "papyrus scrap".
 
 A jar of honey is in the West Magazines. The description is "A small clay jar labeled honey." The print-name is "jar".
 
@@ -1837,7 +1837,7 @@ The Jail Cell is a room in Busiris. It is west of the cell bars.  " [if cell bar
 
 The bloodstain is scenery in the Jail Cell. The description of the bloodstain is "Self-explanatory."
 
-The desperate scratches are scenery in the Jail Cell. The description of the desperate scratches are "Deep grouves carved by prisoners past. You briefly consider adding your own. Maybe later."
+The desperate scratches are scenery in the Jail Cell. The description of the desperate scratches are "Deep grooves carved by prisoners past. You briefly consider adding your own. Maybe later."
 
 The rat is scenery in the Jail Cell. The description of the rat is "There's a feral rat huddled at the corner of your cell. It hisses at you. You don't imagine you'll be getting any answers from it..."
 
@@ -1864,13 +1864,13 @@ Instead of talking to Heracles in the Jail Cell when the cell bars are unexamine
 	say "Maybe you should look around for clues..."
 	
 Instead of talking to Heracles in the Jail Cell when the cell bars are examined and the cell bars are unbroken_a:
-	say "'Heracles.' you say. 'Try the bars again.' [paragraph break]";
+	say "'Heracles,' you say. 'Try the bars again.' [paragraph break]";
 	wait for any key;
 	say "'But the gaps are too small!' he whines.[paragraph break]";
 	wait for any key;
 	say "'I know that.' You feel some regret for saving him. 'Just pry open the bars, you buffoon.'[paragraph break]";
 	wait for any key;
-	say "'Heracles brightens. 'Oh yeah!' He dims.  '...I'm not a baboon!' [paragraph break]";
+	say "Heracles brightens. 'Oh yeah!' He dims.  '...I'm not a baboon!' [paragraph break]";
 	wait for any key;
 	say "'Didn't say you were. Now go.' A baboon. He sure flatters himself. [paragraph break]";
 	 wait for any key;
@@ -1907,7 +1907,7 @@ Upper Hallway is a corridor in Busiris. It is west of Tricolumnar Hall and north
 Instead of talking to Heracles in the Upper Hallway:
 	say "Heracles turns to you. 'There's something strange about this palace. Weren't we just here?' [paragraph break]";
 	wait for any key;
-	say "Maybe. Or maybe this palace is filled with identical meandering hallways. In any case, Heracles right—there's something off about the palace layout...[paragraph break]";
+	say "Maybe. Or maybe this palace is filled with identical meandering hallways. In any case, Heracles is right—there's something off about the palace layout...[paragraph break]";
 
 [Treasury]
 
@@ -1942,7 +1942,7 @@ Instead of smelling a canopic jar:
 	
 Instead of examining something which is in a canopic jar:
 	if the noun is in a unidentified canopic jar:
-		say "Better not take somthing you don't know.";
+		say "Better not take something you don't know.";
 	
 Instead of examining a canopic jar:
 	if the noun is closed:
@@ -1974,24 +1974,24 @@ The northern canopic jar, eastern canopic jar, southern canopic jar, and western
 
 The description of the southern canopic jar is "A human-headed alabaster jar. The resemblance to Jason is not insignificant...you have the sudden urge to explode the jar with your mind, but you should probably try to open it instead." 
 
-The description of north jar is "[if identified]Inside it was, appararently, Osiris' lungs.[otherwise]Unknown Goop north, mushy and waterlogged.".
+The description of north jar is "[if identified]Inside it was, apparently, Osiris' lungs.[otherwise]Unknown Goop north, mushy and waterlogged.".
 			
-The description of east jar is "[if identified]Inside it was, appararently, Osiris' stomach.[otherwise]Unknown Goop east, mushy and waterlogged.".
+The description of east jar is "[if identified]Inside it was, apparently, Osiris' stomach.[otherwise]Unknown Goop east, mushy and waterlogged.".
 		
-The description of south jar is "[if identified]Inside it was, appararently, Osiris' liver.[otherwise]Unknown Goop south, mushy and waterlogged.".
+The description of south jar is "[if identified]Inside it was, apparently, Osiris' liver.[otherwise]Unknown Goop south, mushy and waterlogged.".
 		
-The description of west jar is "[if identified]Inside it was, appararently, Osiris' intestines.[otherwise]Unknown Goop west, mushy and waterlogged.".
+The description of west jar is "[if identified]Inside it was, apparently, Osiris' intestines.[otherwise]Unknown Goop west, mushy and waterlogged.".
 			
 Understand "examine unknown goop" or "examine goop" or "x unknown goop" or "x goop" as a mistake ("It's unknown goop. What else is there to say? You feel as though you're receiving instructions from someone rather incompetent...") when the location is the Crypt of Osiris.
 			
 Understand "take unknown goop" or "take goop" as a mistake ("Better not take something you don't know.") when the location is the Crypt of Osiris.		
-Osiris' lungs is a body part. It is in the north jar. Understand "lung" or "lungs" as Osiris' lungs. The description is "An overly healthy pair of lungs. You didn't like it all that much."
+Osiris' lungs is a body part. It is in the north jar. Understand "lung" or "lungs" as Osiris' lungs. The description is "An overly healthy pair of lungs. You didn't like them all that much."
 	
 Osiris' stomach is a body part. It is in the east jar. The description is "A stomach. Perhaps for digestion."
 	
 Osiris' liver is a body part. It is in the south jar. It is unacquired. Understand "liver" as Osiris' liver. The description is "A liver. It is surprisingly spongy."
 
-Osiris' intestines is a body part. It is in the west jar. Understand "intestine" as Osiris' intestines. The description is "Long. You wonder what it would looks like turned into sausage."
+Osiris' intestines is a body part. It is in the west jar. Understand "intestine" as Osiris' intestines. The description is "Long. You wonder what it would look like turned into sausage."
 	
 Understand "take lung" as a mistake ("Osiris would complain endlessly if you only took one lung.") when the location is the Crypt of Osiris
 
@@ -2023,7 +2023,7 @@ Carry out scooping:
 			if the second noun is a canopic jar:
 				now the second noun is identified;
 				now the player is carrying the noun;
-				say "You swirl the kyathos in the gross mixture, and aha! You are now in possession of the most delicious snack: a [noun]!.".
+				say "You swirl the kyathos in the gross mixture, and aha! You are now in possession of the most delicious snack: a [noun]!".
 	
 [kyathos should not be in crypt of osiris. to be located somewhere that makes more sense]
 
@@ -2057,14 +2057,14 @@ To start the sacrifice:
 	now Heracles is in the Central Court;
 	say "Without further ado, you and Heracles are dragged to the central court, kicking and screaming.[paragraph break]";
 	wait for any key;
-	say "You can see that preparations for the sacrifice has been complete. A massive stone altar stands at the center, surrounded by flickering torches and gleeful guards.[paragraph break]";
+	say "You can see that preparations for the sacrifice have been completed. A massive stone altar stands at the center, surrounded by flickering torches and gleeful guards.[paragraph break]";
 	wait for any key;
 	now King Busiris is in the Central Court;
 	wait for any key;		
 	say "And standing in front of the altar is Busiris, with a sinister smile on his face. [paragraph break]";
-	say "Busiris steps onto a raised dais in the center of the central court. [paragraph break] 'Fools! he booms, his voice echoing off the high stone walls. 'You stand accused by the gods themselves! Fear not--your foreign blood will be a worthy sacrifice!' He throws his head back and cackles with mad delight.[paragraph break]";
+	say "Busiris steps onto a raised dais in the center of the central court. [paragraph break] 'Fools!' he booms, his voice echoing off the high stone walls. 'You stand accused by the gods themselves! Fear not--your foreign blood will be a worthy sacrifice!' He throws his head back and cackles with mad delight.[paragraph break]";
 	wait for any key;
-	say "Around you, a circle of guards brandish their weapon--no easy escape.[paragraph break] ";
+	say "Around you, a circle of guards brandish their weapons--no easy escape.[paragraph break] ";
 	wait for any key;
 	say "You desperately try to make eye contact with Heracles, who stands rigid at your side. Your usual cunning won't be enough to save you here--and with your divine powers suppressed by the Egyptian gods, there's nothing you can do![paragraph break] "; 
 	wait for any key;
@@ -2089,7 +2089,7 @@ To end the sacrifice:
 	wait for any key;
 	say "Heracles turns to you with a terrible dread on his face. 'Medea, I fear this is where my story ends.' [paragraph break]";
 	wait for any key;
-	say "You power through: 'Nevermind that!! I know that you can break through these flimsy shackles. Escape now and stop Busiris while he's distracted!' [paragraph break]";
+	say "You power through: 'Never mind that!! I know that you can break through these flimsy shackles. Escape now and stop Busiris while he's distracted!' [paragraph break]";
 	wait for any key;
 	say "Heracles looks at you with awe. 'Why, Medea! You're a genius!' [paragraph break]";
 	wait for any key;
@@ -2118,11 +2118,11 @@ Instead of going through palace exit:
 To trigger Heracles leaving:
 	say "After escaping from that fiasco, Heracles turns to you. 'Dearest Medea!' He beams at you. 'How glorious it was to adventure with you attending to me! You have a very promising career as a sidekick ahead of you.'[paragraph break]";
 	wait for any key;
-	say "You remain silent, although you're not sure if that's because of self-restraint, accustomation to his antics, or just pure exhaustion.[paragraph break]";
+	say "You remain silent, although you're not sure if that's because of self-restraint, familiarity with his antics, or just pure exhaustion.[paragraph break]";
 	wait for any key;
 	say "'I truly must thank you for your help,' Heracles says, 'and, of course, for healing me with your witchy powers.[paragraph break]";
 	wait for any key;
-	say "I've heard stories about you, but it seems that one should never judge a hero (or heroine) by his (or her) tragedies--especially those written by that snooze Euripides!'[paragraph break]";
+	say "'I've heard stories about you, but it seems that one should never judge a hero (or heroine) by his (or her) tragedies--especially those written by that snooze Euripides!'[paragraph break]";
 	wait for any key;
 	say "...He could have just said 'their.'[paragraph break]"; 
 	wait for any key;
@@ -2228,9 +2228,9 @@ Section 2 - Marketplace
 
 Marketplace of Oxyrhynchos is a room in Oxyrhynchos. "You are in Oxyrhynchos, home of the medjed elephantfish. A busy marketplace stands before you, curdling with people. Vendors crouch behind low mats, their goods spread before them --- fish, fowl, figs, and more. A woman trades herbs with a weary peasant; another offers a bowl of eggs. Nearby, a man squats beside his wares, watching the crowd. On the right, two women barter bread for grain while a trader tips grain into a waiting basket. The hum of haggling fills the dusty square. [if the sun chariot is in the location]Your [sun chariot] is parked nearby.[end if]"
 
-Understand "examine vendors" or "x vendors" as a mistake ("You scan the vendors, intent on finding anyone who may be selling body parts. You don't find that. What you see instead are an array of foodstuffs and household commodities: meats, fish, fowl, herbs, grain, eggs, bread, and figs; sandals, pottery wares, and linen. [italic type]Enough for the humble peasants here to get by[roman type], you scoffed.").
+Understand "examine vendors" or "x vendors" as a mistake ("You scan the vendors, intent on finding anyone who may be selling body parts. You don't find that. What you see instead are an array of foodstuffs and household commodities: meats, fish, fowl, herbs, grain, eggs, bread, and figs; sandals, pottery wares, and linen. [italic type]Enough for the humble peasants here to get by[roman type], you scoff.").
 
-Understand "examine goods" or "x goods" as a mistake ("You find no body parts for sell. What you see instead are an array of foodstuffs and household commodities: meats, fish, fowl, herbs, grain, eggs, bread, and figs; ointments, sandals, pottery wares, and linen.").
+Understand "examine goods" or "x goods" as a mistake ("You find no body parts for sale. What you see instead are an array of foodstuffs and household commodities: meats, fish, fowl, herbs, grain, eggs, bread, and figs; ointments, sandals, pottery wares, and linen.").
 
 
 Table of Fish Trades
@@ -2275,9 +2275,9 @@ Some linen is a thing carried by the sandal vendor. The description is "A folded
 
 The vegetable vendor is a thing-seller in the Marketplace of Oxyrhynchos. The vegetable vendor is female. The trades of the vegetable vendor is Table of Vegetable Trades. The description is "She sits behind a basket of onions and other vegetables." Understand "vegetable seller" or "herb seller" as the vegetable vendor.
 
-Some vegetables are a plural-named thing carried by the vegetable vendor. The description is "A heap of onion, leeks, gourds, and greens, grimy and gritty."
+Some vegetables are a plural-named thing carried by the vegetable vendor. The description is "A heap of onions, leeks, gourds, and greens, grimy and gritty."
 
-The bread vendor is a thing-seller in the Marketplace of Oxyrhynchos. The bread vendor is female. The trades of the bread vendor is Table of Bread Trades. The description is "She displays a shocking variety of bread made from different material and in different shapes." Understand "bread seller" as the bread vendor.
+The bread vendor is a thing-seller in the Marketplace of Oxyrhynchos. The bread vendor is female. The trades of the bread vendor is Table of Bread Trades. The description is "She displays a shocking variety of bread made from different materials and in different shapes." Understand "bread seller" as the bread vendor.
 
 A loaf of bread is an edible thing carried by the bread vendor. The description is "A round loaf, still faintly warm."
 
@@ -2306,12 +2306,12 @@ Some dried fish are a plural-named thing carried by the fisherwoman. The descrip
 The birth amulet is a thing. The amulet can be given or ungiven. The birth amulet is ungiven.
 
 Instead of talking to the fisherman when the birth amulet is ungiven:
-	say "'Interested in buying any fish? We have a great variety! The only one we don't sell is catfish, but that's for obvious reasons.[paragraph break]";
+	say "'Interested in buying any fish? We have a great variety! The only one we don't sell is catfish, but that's for obvious reasons.'[paragraph break]";
 
 [papyrus scraps in oxyrhynchus - something about the elephant fish/catfish. also maybe include something in busiris...]
 
 Instead of talking to the fisherwoman when the birth amulet is ungiven:
-	say "I'm about to give birth, but it's always dangerous business, so we're looking for an amulet.[paragraph break]";
+	say "'I'm about to give birth, but it's always dangerous business, so we're looking for an amulet.'[paragraph break]";
 
 Instead of giving the birth amulet to the fisherwoman when the birth amulet is ungiven:
 	say "fisherwoman says thank you[paragraph break]";
@@ -2331,7 +2331,7 @@ The fishing rod is a thing. The fishing rod can be baited or unbaited. It is unb
 
 Section 3 - Papyri junk
 
-The Junkyard is in Oxyrhynchos. It is north of Marketplace of Oxyrhynchos. "Past the last stalls, the town gives way to the desert's edge, where piles of trash blended in with the sandy landscape, buried layer upon layer. As you get closer, you see a particular [set-link trash pile] that mostly consisted of papyrus scraps and fragments."
+The Junkyard is in Oxyrhynchos. It is north of Marketplace of Oxyrhynchos. "Past the last stalls, the town gives way to the desert's edge, where piles of trash blend in with the sandy landscape, buried layer upon layer. As you get closer, you see a particular [set-link trash pile] that mostly consists of papyrus scraps and fragments."
 
 The trash pile is a papyri-collection in the Junkyard. The print-name is "mound". Understand "trash" or "pile" or "rubbish" or "heap" or "junk" or "mound" as the trash pile.
 
@@ -2356,7 +2356,7 @@ Instead of taking the duat-plant, say "It's too difficult to pull free. Better t
 
 Duat-seeds are on the duat-plant. The print-name is "duat-seeds". The description is "A handful of small, dark seeds, generic and slightly soggy."
 
-The birth amulet is a thing. The description is "A small amulet of a hippo holding her belly and an ankh. Much friendlier looking than then one you just met."
+The birth amulet is a thing. The description is "A small amulet of a hippo holding her belly and an ankh. Much friendlier looking than the one you just met."
 
 Tawaret Conflict is a scene. Tawaret Conflict begins when Penis Acquisition begins. Tawaret Conflict ends when the birth amulet is acquired.
 
@@ -2434,7 +2434,7 @@ Rule for printing the name of a fish:
 A catfish is a closed container. The description of the catfish is "[if player is not carrying catfish] It's a catfish... I wonder if that has any significance? [end if] [if player is carrying closed catfish] You eye the catfish with great suspicion. It looks back at you and reveals nothing. Maybe its silence can be resolved by a good gutting.[end if] [if catfish is open] It's been gutted. Poor catfish."
 
 Instead of taking a fish:
-	say "The fish are swimming freely in the Nile. Maybe you could try fishing for it."
+	say "The fish are swimming freely in the Nile. Maybe you could try fishing for them."
 
 Instead of eating the catfish:
 	say "You look at it with immense distrust. It just looks so awfully... fishy... Better not.".
@@ -2539,7 +2539,7 @@ Natron                            I[line break]
 setseft-seeds                     I[line break]
 Bone-of-the-Sword-fish,cooked     I[line break]
 Redfish,cooked                    I[line break]
-Skul-of-the-Crayfish,cooked       I[line break]
+Skull-of-the-Crayfish,cooked       I[line break]
 Honey                             I[line break]
 abra-ointment                     I
 
@@ -2547,7 +2547,7 @@ Smear the Head therewith for four days."
 
 HEAD_002 is a papyrus-scroll. It is in the House of Life. 
 The library is Medical papyri.
-The title is "ANOTHER REMEDY WHICH THE GODDESS ISIS PREPARED FORT HE GOD RA TO DRIVE OUT THE PAINS THAT ARE IN HIS HEAD".
+The title is "ANOTHER REMEDY WHICH THE GODDESS ISIS PREPARED FOR THE GOD RA TO DRIVE OUT THE PAINS THAT ARE IN HIS HEAD".
 The papyrus-subject is "Headaches".
 The content is "
 Berry-of-the-Coriander             I[line break]
@@ -2765,7 +2765,7 @@ When play begins:
 	pause the game;
 	say "[line break]'It’s a complete disaster!'[line break][line break]Amun let out a heavy sigh as he massaged his temples. The Emergency Meeting of the Pantheon was, once again, shaping up to be…utterly useless.[line break][line break]";
 	wait for any key;
-	say "I’ve begged and begged, but she refuses to leave her temples,' Nephthys continued, 'And why would she, when those Nubians make such splendid offerings? She’ll become an Osiris herself!'[line break][line break]";
+	say "'I’ve begged and begged, but she refuses to leave her temples,' Nephthys continued, 'and why would she, when those Nubians make such splendid offerings? She’ll become an Osiris herself!'[line break][line break]";
     	wait for any key;
     	say "'I had thought,' an especially haggard-looking Anubis replied, 'that we agreed Isis would be no help. Have our previous Emergency Meetings taught us nothing? I am starting to hear whispers--mere whispers, mind you, but whispers nonetheless--about a certain Serapis. Serapis! If Osiris falls, Kemet will fall alongside him. Amun, you must do something!'[line break][line break]";
     	wait for any key;
@@ -2783,9 +2783,9 @@ When play begins:
 	wait for any key;
     	say "'...Has he made any progress in fashioning an Osiris?'[line break][line break]";
 	wait for any key;
-    	say "Sekhmet's snarl was answer enough.  [line break]'[line break]";
+    	say "Sekhmet's snarl was answer enough. [line break][line break]";
 	wait for any key;
-    	say "...I see,' Amun said. 'Perhaps…we should take a brief recess... and reconvene next week.' [line break][line break]";
+    	say "'...I see,' Amun said. 'Perhaps…we should take a brief recess... and reconvene next week.' [line break][line break]";
 	wait for any key;
     	say "This admittedly lackluster statement sent Anubis into a fury. 'This is the ninety-ninth Emergency Meeting we’ve held--enough stalling! The unweighed souls are piling up and spilling into the streets of the living, and poor Medjed is too spooked to perform his duties! I cannot contend with this alone!' [line break][line break]";
 	wait for any key;
@@ -2811,7 +2811,7 @@ When play begins:
 	wait for any key;
 	say "At the sound of 'Medea,' the room fell into a hush. [line break][line break]";
 	wait for any key;
-    	say "'I knew of her before her crimes reached the corners of the world,'  Khonsu said. 'Before she slaughtered her children and tricked the Corinthian princess. Her story was simpler then. but striking in its resemblance to the issue that plagues us today.[line break][line break]";
+    	say "'I knew of her before her crimes reached the corners of the world,'  Khonsu said. 'Before she slaughtered her children and tricked the Corinthian princess. Her story was simpler then, but striking in its resemblance to the issue that plagues us today.[line break][line break]";
 	wait for any key;
     	say "To further her own goals, Medea cut her own brother into many pieces and scattered him into the sea.'[line break][line break]";
 	wait for any key;
