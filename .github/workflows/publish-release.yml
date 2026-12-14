@@ -1,0 +1,76 @@
+name: Publish game release to Pages
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag of the published release to deploy (for example, v0.1.0)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Download web ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo "$GITHUB_REPOSITORY" \
+            --pattern osiris-web.zip \
+            --pattern "ReassemblingOsiris-${RELEASE_TAG}-web.zip" \
+            --dir "$RUNNER_TEMP/osiris-release" -- "$RELEASE_TAG"
+
+      - name: Prepare site
+        id: site
+        run: |
+          archive="$RUNNER_TEMP/osiris-release/osiris-web.zip"
+          if [[ ! -f "$archive" ]]; then
+            archive="$RUNNER_TEMP/osiris-release/ReassemblingOsiris-${RELEASE_TAG}-web.zip"
+          fi
+
+          site="$RUNNER_TEMP/osiris-site"
+          unzip -q "$archive" -d "$site"
+
+          # Older exports wrap the web files in a single directory.
+          if [[ ! -f "$site/index.html" ]]; then
+            shopt -s nullglob
+            entrypoints=("$site"/*/index.html)
+            if (( ${#entrypoints[@]} == 1 )); then
+              site="${entrypoints[0]%/index.html}"
+            fi
+          fi
+
+          if [[ ! -f "$site/index.html" || ! -f "$site/play.html" || ! -f "$site/interpreter/vorple.min.js" ]]; then
+            echo 'The web ZIP must include index.html, play.html, and the Vorple interpreter.' >&2
+            exit 1
+          fi
+          printf 'path=%s\n' "$site" >> "$GITHUB_OUTPUT"
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.site.outputs.path }}
+
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
